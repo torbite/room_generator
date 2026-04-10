@@ -1,4 +1,4 @@
-module example/room_gen
+module github.com/torbite/room_generator
 
 go 1.26.1
 

@@ -1,7 +1,7 @@
 package main
 
 import (
-	"example/room_gen/rog"
+	"github.com/torbite/room_generator/rog"
 	"fmt"
 )
 
